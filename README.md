@@ -17,7 +17,7 @@ It focuses on `clean structure`, `responsive layout`, and maintainable code.
 
 ## 🔗 Live Demo
 
-[🌍 Visit Site]()
+[🌍 Visit Site](https://proppel-site-4q5jhx722-webnamaxs-projects.vercel.app)
 
 ## 🧰 Tech Stack
 
@@ -47,7 +47,7 @@ It focuses on `clean structure`, `responsive layout`, and maintainable code.
 
 ```bash
 # Clone project
-git clone
+git clone https://github.com/WebnaMax/Proppel-Site.git
 
 # Move into folder
 cd propel
